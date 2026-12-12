@@ -1,0 +1,482 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<itunes:author>Brandon Carpenter</itunes:author>
+<itunes:owner><itunes:name>Brandon Carpenter</itunes:name><itunes:email>brandoncnews@muse.ai</itunes:email></itunes:owner>
+<managingEditor>brandoncnews@muse.ai (Brandon Carpenter)</managingEditor>
+  <title>The Velocity Report</title>
+  <description>A fast daily tour of news, crime, strange stories, markets, celebrity, AI, agriculture, and food
+
+AI Generated</description>
+  <language>en</language>
+  <itunes:explicit>false</itunes:explicit>
+  <atom:link href="https://muse.ai/podcasts/feed/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0" rel="self" type="application/rss+xml"/>
+  <itunes:image href="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/cover.png"/>
+  <image>
+    <url>https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/cover.png</url>
+    <title>The Velocity Report</title>
+    <link>https://muse.ai/podcasts/feed/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0</link>
+  </image>
+  <item>
+    <title>The Velocity Report: October 25, 2026</title>
+    <description>Alex and Jordan cover today&apos;s news, crime, strange stories, markets, celebrity, AI, agriculture, and food
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-1eebb137-f20d-4edd-955f-64d6a2eb7126.mp3" length="3182629" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-1eebb137-f20d-4edd-955f-64d6a2eb7126</guid>
+    <pubDate>Mon, 26 Oct 2026 03:12:25 +0000</pubDate>
+    <itunes:duration>397</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: October 25, 2026 (New Voices)</title>
+    <description>Alex and Jordan re-record today&apos;s episode with the show&apos;s new voices: news, crime, strange stories, markets, celebrity, AI, agriculture, and food
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-62a7f1e3-94c1-4a1b-99b3-4a33007d192d.mp3" length="3389413" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-62a7f1e3-94c1-4a1b-99b3-4a33007d192d</guid>
+    <pubDate>Mon, 26 Oct 2026 03:16:37 +0000</pubDate>
+    <itunes:duration>423</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: October 26, 2026</title>
+    <description>Alex and Jordan cover today&apos;s news, crime, strange stories, markets, celebrity, AI, agriculture, and food
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-d1b32b7a-430e-453b-8ce6-3ac30c99dcf0.mp3" length="4584997" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-d1b32b7a-430e-453b-8ce6-3ac30c99dcf0</guid>
+    <pubDate>Mon, 26 Oct 2026 12:44:42 +0000</pubDate>
+    <itunes:duration>573</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: October 27, 2026</title>
+    <description>Alex and Jordan cover today&apos;s news, crime, strange stories, markets, celebrity, AI, agriculture, and food
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-3b2836ae-9273-4441-81d3-53eb89457791.mp3" length="4023589" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-3b2836ae-9273-4441-81d3-53eb89457791</guid>
+    <pubDate>Tue, 27 Oct 2026 12:43:15 +0000</pubDate>
+    <itunes:duration>502</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: October 28, 2026</title>
+    <description>Alex and Jordan cover today&apos;s news, crime, strange stories, markets, celebrity, AI, agriculture, and food
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-57587222-d16a-4b4f-9c1f-efad4d215fe5.mp3" length="5428261" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-57587222-d16a-4b4f-9c1f-efad4d215fe5</guid>
+    <pubDate>Wed, 28 Oct 2026 12:44:29 +0000</pubDate>
+    <itunes:duration>678</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: October 29, 2026</title>
+    <description>Alex and Jordan cover today&apos;s news, crime, strange stories, markets, celebrity, AI, agriculture, and food
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-c0fbd680-7668-41d8-ab5c-9bd6cadc599f.mp3" length="5566501" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-c0fbd680-7668-41d8-ab5c-9bd6cadc599f</guid>
+    <pubDate>Thu, 29 Oct 2026 12:45:05 +0000</pubDate>
+    <itunes:duration>695</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: October 30, 2026</title>
+    <description>Alex and Jordan cover today&apos;s news, crime, strange stories, markets, celebrity, AI, agriculture, and food
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-78f8cb47-e2eb-4ac4-8d11-6e178ab27596.mp3" length="4683493" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-78f8cb47-e2eb-4ac4-8d11-6e178ab27596</guid>
+    <pubDate>Fri, 30 Oct 2026 12:45:56 +0000</pubDate>
+    <itunes:duration>585</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: October 31, 2026</title>
+    <description>Alex and Jordan cover today&apos;s news, crime, strange stories, markets, celebrity, AI, agriculture, and food
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-272b3ce1-b8fe-4ecd-9dc8-3cb3b77814dc.mp3" length="4609573" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-272b3ce1-b8fe-4ecd-9dc8-3cb3b77814dc</guid>
+    <pubDate>Sat, 31 Oct 2026 12:45:45 +0000</pubDate>
+    <itunes:duration>576</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 1, 2026</title>
+    <description>Alex and Jordan cover today&apos;s news, crime, strange stories, markets, celebrity, AI, agriculture, and food
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-6643a8bb-314d-4ae4-9d0a-c1985a14798c.mp3" length="5270821" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-6643a8bb-314d-4ae4-9d0a-c1985a14798c</guid>
+    <pubDate>Sun, 01 Nov 2026 13:46:11 +0000</pubDate>
+    <itunes:duration>658</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 2, 2026</title>
+    <description>Alex and Jordan cover today&apos;s news, crime, strange stories, markets, celebrity, AI, agriculture, and food
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-a31203db-9822-4c52-839a-f7a8e8e04008.mp3" length="5591845" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-a31203db-9822-4c52-839a-f7a8e8e04008</guid>
+    <pubDate>Mon, 02 Nov 2026 13:47:51 +0000</pubDate>
+    <itunes:duration>698</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 3, 2026</title>
+    <description>Alex and Jordan cover today&apos;s news, crime, strange stories, markets, celebrity, AI, agriculture, and food
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-a72428f1-5964-44bc-9947-8db7c64a69e7.mp3" length="5722597" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-a72428f1-5964-44bc-9947-8db7c64a69e7</guid>
+    <pubDate>Tue, 03 Nov 2026 13:46:15 +0000</pubDate>
+    <itunes:duration>715</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 4, 2026</title>
+    <description>Alex and Jordan cover today&apos;s news, crime, strange stories, markets, celebrity, AI, agriculture, and food
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-fbeec7b4-f1fa-4fc2-a369-2577c28b7c0b.mp3" length="5845093" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-fbeec7b4-f1fa-4fc2-a369-2577c28b7c0b</guid>
+    <pubDate>Wed, 04 Nov 2026 14:03:51 +0000</pubDate>
+    <itunes:duration>730</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 5, 2026</title>
+    <description>Alex and Jordan cover today&apos;s news, crime, strange stories, markets, celebrity, AI, agriculture, and food
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-cf9d6ecc-fcd2-469d-bb72-9ee2c9a7291a.mp3" length="5845093" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-cf9d6ecc-fcd2-469d-bb72-9ee2c9a7291a</guid>
+    <pubDate>Thu, 05 Nov 2026 13:53:21 +0000</pubDate>
+    <itunes:duration>730</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 6, 2026</title>
+    <description>Alex and Jordan cover the October jobs beat, the market rout, the unfinished Senate count, and more
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-60f3d47f-290f-475f-bcc6-0fc45245e47b.mp3" length="4408741" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-60f3d47f-290f-475f-bcc6-0fc45245e47b</guid>
+    <pubDate>Fri, 06 Nov 2026 13:51:31 +0000</pubDate>
+    <itunes:duration>551</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 7, 2026</title>
+    <description>Alex and Jordan cover the deadly tanker attack in the Gulf, the Miller chief of staff pick, the Russell Brand verdict, and more
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-1e068b63-a759-4783-9b1c-761b946e16a4.mp3" length="4762789" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-1e068b63-a759-4783-9b1c-761b946e16a4</guid>
+    <pubDate>Sat, 07 Nov 2026 13:53:25 +0000</pubDate>
+    <itunes:duration>595</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 8, 2026</title>
+    <description>Alex and Jordan cover the escalating Gulf tanker crisis, the market&apos;s wild week, OpenAI&apos;s trillion-dollar valuation, and more
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-3de3bcd3-9150-4128-8800-1ea3e8f45ad8.mp3" length="5420197" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-3de3bcd3-9150-4128-8800-1ea3e8f45ad8</guid>
+    <pubDate>Sun, 08 Nov 2026 13:47:38 +0000</pubDate>
+    <itunes:duration>677</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 9, 2026</title>
+    <description>Alex and Jordan cover the Gulf&apos;s weekend of fire, Russell Brand&apos;s sentencing day, Nvidia&apos;s board inquiry, and more
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-2b74b222-0efb-4515-a117-a258d4fa0172.mp3" length="4847077" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-2b74b222-0efb-4515-a117-a258d4fa0172</guid>
+    <pubDate>Mon, 09 Nov 2026 13:47:13 +0000</pubDate>
+    <itunes:duration>605</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 10, 2026</title>
+    <description>Alex and Jordan cover the hot October inflation report, Ukraine talks opening in Abu Dhabi, Russell Brand&apos;s sentence, and more
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-c08a3eed-6823-476e-8032-4b7958bcaa5f.mp3" length="5140069" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-c08a3eed-6823-476e-8032-4b7958bcaa5f</guid>
+    <pubDate>Tue, 10 Nov 2026 13:47:44 +0000</pubDate>
+    <itunes:duration>642</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 11, 2026</title>
+    <description>Alex and Jordan cover day two of the Abu Dhabi Ukraine talks, the Donaldson sentencing in Northern Ireland, a mystery asteroid, hot inflation and the Fed, and more
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-94cb984f-5548-465a-9449-bf68b9c9d372.mp3" length="4505509" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-94cb984f-5548-465a-9449-bf68b9c9d372</guid>
+    <pubDate>Wed, 11 Nov 2026 13:47:47 +0000</pubDate>
+    <itunes:duration>563</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 12, 2026</title>
+    <description>Alex and Jordan cover Nvidia&apos;s board weighing the future of Jensen Huang, the Mississippi Senate flip, a mystery object in space, and more
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-f28ce0dc-8531-48a7-b2fa-0a8b1fd62b84.mp3" length="6175141" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-f28ce0dc-8531-48a7-b2fa-0a8b1fd62b84</guid>
+    <pubDate>Thu, 12 Nov 2026 13:51:50 +0000</pubDate>
+    <itunes:duration>771</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 13, 2026</title>
+    <description>Alex and Jordan cover Jensen Huang&apos;s resignation from Nvidia, the Brooklyn building collapse, the Abu Dhabi talks moving to Moscow, and more
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-7b725163-5641-4451-82a9-caae998a953c.mp3" length="5422885" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-7b725163-5641-4451-82a9-caae998a953c</guid>
+    <pubDate>Fri, 13 Nov 2026 13:52:04 +0000</pubDate>
+    <itunes:duration>677</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 14, 2026</title>
+    <description>Alex and Jordan cover the nationwide FAA ground stop, the New Orleans riverboat rescue, Alaska&apos;s historic governor race, and more
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-0770e2f0-ee2a-45d0-aac6-b0986695596c.mp3" length="5837221" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-0770e2f0-ee2a-45d0-aac6-b0986695596c</guid>
+    <pubDate>Sat, 14 Nov 2026 13:51:19 +0000</pubDate>
+    <itunes:duration>729</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 15, 2026</title>
+    <description>Alex and Jordan cover the first-ever Starship catch, the Donbas-for-NATO question, the Microsoft outage, and more
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-9e01e936-1caa-4275-b0b0-713aac48bf38.mp3" length="5317477" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-9e01e936-1caa-4275-b0b0-713aac48bf38</guid>
+    <pubDate>Sun, 15 Nov 2026 13:49:54 +0000</pubDate>
+    <itunes:duration>664</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 16, 2026</title>
+    <description>Alex and Jordan cover the Trump-Xi-Putin meeting in Shenzhen, Estonia closing its Russian border, the Vulcan rocket failure, and more
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-380dd0d2-0441-48dc-b449-4956d7cc0473.mp3" length="4858213" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-380dd0d2-0441-48dc-b449-4956d7cc0473</guid>
+    <pubDate>Mon, 16 Nov 2026 13:49:02 +0000</pubDate>
+    <itunes:duration>607</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 17, 2026</title>
+    <description>Alex and Jordan cover Trump&apos;s Asia trip ahead of Thursday&apos;s three-way summit in Shenzhen, the Clancy retrial, a possible new dwarf planet, and more
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-40963b16-ad4c-4e2e-96c1-a536a1f7ace2.mp3" length="4609957" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-40963b16-ad4c-4e2e-96c1-a536a1f7ace2</guid>
+    <pubDate>Tue, 17 Nov 2026 13:52:57 +0000</pubDate>
+    <itunes:duration>576</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 18, 2026</title>
+    <description>Alex and Jordan cover Iran&apos;s strikes on American bases in Kuwait and Bahrain, Nvidia&apos;s record quarter, Anthropic&apos;s IPO pricing, and more
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-25a13daa-a191-4107-82ac-10631367785d.mp3" length="4804645" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-25a13daa-a191-4107-82ac-10631367785d</guid>
+    <pubDate>Wed, 18 Nov 2026 13:54:14 +0000</pubDate>
+    <itunes:duration>600</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 19, 2026</title>
+    <description>Alex and Jordan cover the first-ever Trump-Xi-Putin trilateral summit in Shenzhen, Anthropic&apos;s record IPO debut, and Grand Theft Auto VI&apos;s launch
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-1178f101-835c-40c4-9007-aabc4c56083b.mp3" length="5706277" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-1178f101-835c-40c4-9007-aabc4c56083b</guid>
+    <pubDate>Thu, 19 Nov 2026 13:52:02 +0000</pubDate>
+    <itunes:duration>713</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 20, 2026</title>
+    <description>Alex and Jordan cover the International Court of Justice genocide ruling against Myanmar, Florida&apos;s record twentieth execution of the year, and Wall Street&apos;s sixth straight losing day
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-f219345d-d244-4815-a993-4cca5aacfeba.mp3" length="4422373" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-f219345d-d244-4815-a993-4cca5aacfeba</guid>
+    <pubDate>Fri, 20 Nov 2026 13:49:33 +0000</pubDate>
+    <itunes:duration>552</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 21, 2026</title>
+    <description>Alex and Jordan cover Wall Street&apos;s worst week since the pandemic, the Palisades Fire arson verdict, and the biggest entertainment launch in history
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-6dee7f4e-bc51-43c9-897e-756fc35791b4.mp3" length="5971429" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-6dee7f4e-bc51-43c9-897e-756fc35791b4</guid>
+    <pubDate>Sat, 21 Nov 2026 13:51:42 +0000</pubDate>
+    <itunes:duration>746</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 22, 2026</title>
+    <description>Alex and Jordan cover the FBI crime database hack, the capture of El Chapo Isidro, record flooding in Florida, and a star system that should not exist
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-c9af08af-134e-47d8-8023-f3fe1dabca64.mp3" length="4753189" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-c9af08af-134e-47d8-8023-f3fe1dabca64</guid>
+    <pubDate>Sun, 22 Nov 2026 13:46:57 +0000</pubDate>
+    <itunes:duration>594</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 23, 2026</title>
+    <description>Alex and Jordan cover the Democrats&apos; largest House majority since 1992, the Monday market rebound, the Nvidia probe, and a measles death in Virginia
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-524c00b5-02e2-4fb4-b1f3-48d25157041d.mp3" length="5668837" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-524c00b5-02e2-4fb4-b1f3-48d25157041d</guid>
+    <pubDate>Mon, 23 Nov 2026 13:50:45 +0000</pubDate>
+    <itunes:duration>708</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 24, 2026</title>
+    <description>Alex and Jordan cover Nvidia bringing back Jensen Huang, the Monday market surge, Russia&apos;s nuclear warnings, and the measles outbreak in Pennsylvania
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-0f78040c-f4f9-4890-88bd-3e0a91dd47e6.mp3" length="4550629" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-0f78040c-f4f9-4890-88bd-3e0a91dd47e6</guid>
+    <pubDate>Tue, 24 Nov 2026 13:49:37 +0000</pubDate>
+    <itunes:duration>568</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 25, 2026</title>
+    <description>Alex and Jordan cover the GDP revision to 4.3 percent, the split market with the Dow above 50,000, Ezra Frech&apos;s Dancing with the Stars win, Anthropic slipping below its IPO price, and Deere&apos;s warning
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-223b5a11-c3e5-48d1-a8f0-c5dac5edcac2.mp3" length="6371070" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-223b5a11-c3e5-48d1-a8f0-c5dac5edcac2</guid>
+    <pubDate>Wed, 25 Nov 2026 13:50:53 +0000</pubDate>
+    <itunes:duration>794</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 26, 2026</title>
+    <description>Alex and Jordan cover the Thanksgiving storm that postponed the Macy&apos;s parade, October PCE at 3.8 percent, Wednesday&apos;s wild market reversal, the Huawei verdict, and Vance on Huang, with Amber reporting from New York City
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-ff86ade2-ef74-4d46-bea6-601665ccd4ba.mp3" length="5532798" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-ff86ade2-ef74-4d46-bea6-601665ccd4ba</guid>
+    <pubDate>Thu, 26 Nov 2026 13:48:24 +0000</pubDate>
+    <itunes:duration>689</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 27, 2026</title>
+    <description>Alex and Jordan cover the oil surge after the Saudi refinery strike, the Black Friday market rebound, Nvidia&apos;s export halt, and Andy Taylor, with Amber reporting from Herald Square
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-19144339-b978-47ca-8232-f866b15057d2.mp3" length="6096421" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-19144339-b978-47ca-8232-f866b15057d2</guid>
+    <pubDate>Fri, 27 Nov 2026 13:53:55 +0000</pubDate>
+    <itunes:duration>762</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 28, 2026</title>
+    <description>Alex and Jordan cover the 100th Macy&apos;s parade stepping off after its first-ever postponement, the Kenya cult leader verdict, record Black Friday spending, and a possible hidden planet, with Amber reporting from Herald Square
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-9bb5075e-3f78-4399-90f0-411a00e898c6.mp3" length="5878590" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-9bb5075e-3f78-4399-90f0-411a00e898c6</guid>
+    <pubDate>Sat, 28 Nov 2026 13:48:50 +0000</pubDate>
+    <itunes:duration>732</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 29, 2026</title>
+    <description>Alex and Jordan cover the United Fidelity bank failure, a record Black Friday, the Los Angeles earthquake, and the Duterte trial opening, with Amber reporting from The Hague
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-e900687c-3b57-46a5-89f9-ccdf385336c1.mp3" length="6132606" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-e900687c-3b57-46a5-89f9-ccdf385336c1</guid>
+    <pubDate>Sun, 29 Nov 2026 13:51:31 +0000</pubDate>
+    <itunes:duration>764</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: November 30, 2026</title>
+    <description>Alex and Jordan cover Spain&apos;s election result, the Duterte trial opening in The Hague, SpaceX-Tesla merger talks and Amazon&apos;s AI office suite, with Amber reporting from Madrid
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-aa117b3f-c9cf-4e6f-ae36-a7665d49c08b.mp3" length="5706750" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-aa117b3f-c9cf-4e6f-ae36-a7665d49c08b</guid>
+    <pubDate>Mon, 30 Nov 2026 13:57:18 +0000</pubDate>
+    <itunes:duration>710</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: December 1, 2026</title>
+    <description>Alex and Jordan cover the White House weighing a stake in Nvidia, Kim Jong Un&apos;s first state visit to Beijing, Florida&apos;s record execution year and the SETI signals, with Amber reporting from Beijing
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-1223fcdb-707c-4cb2-9552-03dba83c8db2.mp3" length="5741502" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-1223fcdb-707c-4cb2-9552-03dba83c8db2</guid>
+    <pubDate>Tue, 01 Dec 2026 13:48:08 +0000</pubDate>
+    <itunes:duration>715</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: December 3, 2026</title>
+    <description>Alex and Jordan cover the tanker explosion in the Strait of Hormuz, the Epstein files bill heading to the president, the NSA post-quantum warning and bitcoin&apos;s slide, with Amber reporting from Dubai
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-158b7b7a-e02b-4f8b-8d34-eca28c1b9151.mp3" length="6141630" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-158b7b7a-e02b-4f8b-8d34-eca28c1b9151</guid>
+    <pubDate>Thu, 03 Dec 2026 15:55:32 +0000</pubDate>
+    <itunes:duration>765</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: December 4, 2026</title>
+    <description>Alex and Jordan cover the surprise November jobs report, the homecoming in Venezuela, the Fort Hood execution fight and Tiger Woods&apos; return, with Amber reporting from Caracas
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-730cc190-e927-4d22-95cb-2c8e35674161.mp3" length="6191934" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-730cc190-e927-4d22-95cb-2c8e35674161</guid>
+    <pubDate>Fri, 04 Dec 2026 13:49:30 +0000</pubDate>
+    <itunes:duration>771</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: December 7, 2026</title>
+    <description>Alex and Jordan cover the Houthi drone strike on Riyadh&apos;s Faisaliah Tower, Eisenkot forming a government in Israel, the first 23-hour trading day on Wall Street, and OpenAI&apos;s math claim, with Amber reporting from Conway, South Carolina
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-3e28e116-f13a-46f4-9272-9500e8ea7087.mp3" length="12390270" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-3e28e116-f13a-46f4-9272-9500e8ea7087</guid>
+    <pubDate>Mon, 07 Dec 2026 15:33:55 +0000</pubDate>
+    <itunes:duration>773</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: December 8, 2026</title>
+    <description>Alex and Jordan cover the shutdown countdown and the Pentagon memo, the Eisenkot government bid in Israel, a 730 million dollar health insurance fraud case, and NASA&apos;s first Roman telescope images, with Amber reporting from Washington
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-942987d5-a89b-4c4d-b808-647ec443b200.mp3" length="12111102" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-942987d5-a89b-4c4d-b808-647ec443b200</guid>
+    <pubDate>Tue, 08 Dec 2026 13:44:18 +0000</pubDate>
+    <itunes:duration>755</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: December 9, 2026</title>
+    <description>Alex and Jordan cover the Fed rate decision, the House funding vote, Thailand-Cambodia fighting, the Megaspeed chip indictment, NASA&apos;s IMAP discovery, and Lilly&apos;s retatrutide results, with Amber reporting from Washington
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-ad673449-971c-4beb-9c3a-5e4dac79aa29.mp3" length="13275390" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-ad673449-971c-4beb-9c3a-5e4dac79aa29</guid>
+    <pubDate>Wed, 09 Dec 2026 13:50:08 +0000</pubDate>
+    <itunes:duration>828</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: December 10, 2026</title>
+    <description>Alex and Jordan cover the Fed rate hike and November inflation report, the House funding bill, Thailand-Cambodia fighting, the Mangione sentencing filing, the Wright-Patterson drone files, Broadcom earnings, Golden Globe nominations, Google&apos;s Gemini agent rollout, the December WASDE, and a cereal recall, with Amber reporting from Manhattan
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-16748bf7-26c0-466d-8348-2e90f713c03f.mp3" length="12313854" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-16748bf7-26c0-466d-8348-2e90f713c03f</guid>
+    <pubDate>Thu, 10 Dec 2026 13:46:40 +0000</pubDate>
+    <itunes:duration>768</itunes:duration>
+  </item>
+  <item>
+    <title>The Velocity Report: December 11, 2026</title>
+    <description>Alex and Jordan cover Eisenkot taking office in Israel, the Senate funding deadline, the Mangione state trial ruling, a dark matter galaxy puzzle, Thursday&apos;s market selloff, the AAFCA awards, Nvidia&apos;s chip ownership plan, the December WASDE, and the FDA sprout outbreak report, with Amber reporting from Washington
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-2c0f6340-9a9d-4c7d-bd4d-63c764a36c44.mp3" length="12975870" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-2c0f6340-9a9d-4c7d-bd4d-63c764a36c44</guid>
+    <pubDate>Fri, 11 Dec 2026 13:41:46 +0000</pubDate>
+    <itunes:duration>809</itunes:duration>
+  </item>
+</channel>
+</rss>
