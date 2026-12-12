@@ -1,9 +1,12 @@
 """Fetch the live Velocity Report RSS feed, inject the missing
-channel author/owner metadata, and write feed.xml.
+channel author/owner metadata and show artwork, and write feed.xml.
 
 Deliberately text-based, not an XML re-serialisation: episode items,
 GUIDs, and enclosure URLs are preserved exactly as published. Only the
-three channel-level tags Spotify requires are added or replaced.
+channel-level tags Spotify requires are added or replaced, plus the
+channel cover image, which points at the artwork hosted in this repo
+(Muse's feed only accepts art it generates itself). Episode items
+keep their own generated covers.
 """
 
 import re
@@ -18,6 +21,10 @@ OUTPUT = "feed.xml"
 # visible in the served feed and receives Spotify's verification code.
 AUTHOR = "Brandon Carpenter"
 EMAIL = "brandoncnews@muse.ai"
+
+# Show artwork (3000x3000 JPEG) hosted in this repo and served by
+# GitHub Pages next to feed.xml. Approved by the owner Dec 11, 2026.
+COVER_URL = "https://bhaadhguru.github.io/velocity-report-feed/velocity-report-cover-3000.jpg"
 
 TAGS = [
     (r"<itunes:author>.*?</itunes:author>",
@@ -65,6 +72,29 @@ def main() -> None:
         block = "\n" + "\n".join(missing)
         updated = updated[:insert_at] + block + updated[insert_at:]
 
+
+    # Point the channel-level cover at the hosted artwork. Only the
+    # part of the feed before the first <item> is touched, so episode
+    # covers stay exactly as published.
+    head, sep, rest = updated.partition("<item>")
+    head, n_itunes = re.subn(
+        r'<itunes:image\s+href="[^"]*"\s*/>',
+        f'<itunes:image href="{COVER_URL}"/>',
+        head,
+        count=1,
+    )
+    if not n_itunes:
+        insert_at = re.search(r"<channel\s*>", head).end()
+        tag = f'\n<itunes:image href="{COVER_URL}"/>'
+        head = head[:insert_at] + tag + head[insert_at:]
+    head = re.sub(
+        r"(<image>\s*<url>)[^<]*(</url>)",
+        rf"\g<1>{COVER_URL}\g<2>",
+        head,
+        count=1,
+    )
+    updated = head + sep + rest
+
     # The mirror must still be well-formed XML, carry the new fields,
     # and contain episodes. On any failure the workflow stops and the
     # last good feed stays live.
@@ -74,6 +104,7 @@ def main() -> None:
         sys.exit("Mirrored feed has no episodes; refusing to publish it.")
     assert EMAIL in updated
     assert "<itunes:author>" in updated and "<itunes:owner>" in updated
+    assert COVER_URL in updated.split("<item>")[0]
 
     with open(OUTPUT, "w", encoding="utf-8") as f:
         f.write(updated)
