@@ -2,9 +2,9 @@ name: Mirror Velocity Report feed
 
 on:
   schedule:
-    # Once daily. 14:30 UTC = 8:30 AM CST (9:30 AM CDT), after the
-    # daily episode publishes around 7:38 AM Central.
-    - cron: "30 14 * * *"
+    # Twice daily. 14:30 UTC is the 8:30 AM Central mirror; the 14:37/20:37
+    # UTC runs provide catch-up slots after the daily episode publishes.
+    - cron: "37 14,20 * * *"
   push:
     branches: [main]
     paths-ignore:
@@ -44,6 +44,7 @@ jobs:
         run: |
           mkdir -p _site
           cp feed.xml _site/feed.xml
+          cp velocity-report-cover-3000.jpg _site/
       - uses: actions/configure-pages@v5
         with:
           enablement: true
