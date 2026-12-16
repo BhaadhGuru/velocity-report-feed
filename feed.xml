@@ -518,5 +518,15 @@ AI Generated</description>
     <pubDate>Tue, 15 Dec 2026 13:42:01 +0000</pubDate>
     <itunes:duration>665</itunes:duration>
   </item>
+  <item>
+    <title>The Velocity Report: December 16, 2026</title>
+    <description>Alex, Jordan and Amber cover the G20 close and prisoner exchange, Minneapolis murder charges, black holes, markets, Oscar shortlists, AI training findings, the farm bill, and food recalls.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-2f7dd463-8841-49af-b4e6-4d46ccd46e9d.mp3" length="10995812" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-2f7dd463-8841-49af-b4e6-4d46ccd46e9d</guid>
+    <pubDate>Wed, 16 Dec 2026 13:46:45 +0000</pubDate>
+    <itunes:duration>685</itunes:duration>
+  </item>
 </channel>
 </rss>
