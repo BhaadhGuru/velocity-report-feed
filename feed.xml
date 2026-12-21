@@ -568,5 +568,15 @@ AI Generated</description>
     <pubDate>Sun, 20 Dec 2026 13:43:00 +0000</pubDate>
     <itunes:duration>658</itunes:duration>
   </item>
+  <item>
+    <title>The Velocity Report: December 21, 2026</title>
+    <description>Alex, Jordan and Amber report the Crimean Bridge rail halt, a Polymarket fraud verdict, the first nuclear clocks, record box office, OpenAI&apos;s halted agents, Brazil soybean weather, and a new blood pressure pill.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-ff4569f4-0b20-4f91-8fbf-0091d222dfa3.mp3" length="10604900" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-ff4569f4-0b20-4f91-8fbf-0091d222dfa3</guid>
+    <pubDate>Mon, 21 Dec 2026 13:43:45 +0000</pubDate>
+    <itunes:duration>661</itunes:duration>
+  </item>
 </channel>
 </rss>
