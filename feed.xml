@@ -678,5 +678,15 @@ AI Generated</description>
     <pubDate>Thu, 31 Dec 2026 13:43:08 +0000</pubDate>
     <itunes:duration>697</itunes:duration>
   </item>
+  <item>
+    <title>The Velocity Report: January 1, 2027</title>
+    <description>Alex, Jordan and Amber report the Kashmir avalanche rescue, California&apos;s death-row commutation ruling, vanishing stars in Harvard&apos;s plates, a lower close to 2026 for stocks, 1931 films entering the public domain, confirmed AI privacy failures, soybeans outpacing corn, and new Medicare drug prices.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/931510680045230/965d4cb8-0025-421b-9913-a71da7859be0/ep-ded6cfaa-2cee-4133-b9b5-fb54986375b0.mp3" length="10926692" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-ded6cfaa-2cee-4133-b9b5-fb54986375b0</guid>
+    <pubDate>Fri, 01 Jan 2027 13:44:20 +0000</pubDate>
+    <itunes:duration>681</itunes:duration>
+  </item>
 </channel>
 </rss>
